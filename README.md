@@ -1,6 +1,6 @@
 - 👋 Hi, I’m ViolaCremella
 - 👀 I’m interested in learning Python
-- 🌱 I’m currently learning CSS
+- 🌱 I’m currently learning now learning Python
 - 💞️ I’m looking to collaborate on making webpages
 - 📫 How to reach me, OUTERSPACE
 - 😄 Pronouns: she/her
